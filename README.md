@@ -3,7 +3,7 @@
 The **Vortex Backend** is a robust Spring Boot application designed to power a modern video streaming platform. It handles video uploads, processing (transcoding to HLS), and streaming, leveraging AWS S3 (via DigitalOcean Spaces) for storage and PostgreSQL for metadata management.
 
 ## 🔗 Repository Links
-* **Backend:** [github.com/santrupt29/stream-spring-backend](https://github.com/santrupt29/stream-spring-backend)
+* **Backend:** [github.com/PranavP2412/stream-spring-backend](https://github.com/PranavP2412/stream-spring-backend)
 * **Frontend:** [github.com/santrupt29/stream-frontend](https://github.com/santrupt29/stream-frontend)
 * **Demo Video:** [Google Drive](https://drive.google.com/file/d/1i2dA_rtdg3DQUt39PzZR2UWTh1sWG9uD)
 
